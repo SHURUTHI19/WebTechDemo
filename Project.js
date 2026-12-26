@@ -64,7 +64,7 @@ let product = [
     },
     {
         id: 8,
-        prodName : "refrigerator",
+        prodName : "Refrigerator",
         image : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyXOVrM6bM5eDMKy0C_UkT8wUCnAm_A_DynebxesGF8g&s=10",
         price : 60000,
         rating : 4.8,
